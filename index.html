@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Official links for Toonnezz — gaming, funny moments, streams, and more." />
+  <meta name="theme-color" content="#0b0b0d" />
+  <title>Toonnezz | Links</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Orbitron:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #070709;
+      --panel: rgba(17, 17, 21, 0.88);
+      --panel-2: rgba(26, 26, 32, 0.9);
+      --text: #f7f7f8;
+      --muted: #a6a6af;
+      --red: #e50914;
+      --red-2: #ff2b36;
+      --border: rgba(255,255,255,0.08);
+      --shadow: 0 24px 80px rgba(0,0,0,.45);
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      min-height: 100%;
+      background:
+        radial-gradient(circle at 20% 0%, rgba(229, 9, 20, 0.18), transparent 38%),
+        radial-gradient(circle at 90% 90%, rgba(229, 9, 20, 0.10), transparent 30%),
+        var(--bg);
+      color: var(--text);
+      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    body {
+      display: grid;
+      place-items: center;
+      padding: 28px 18px 40px;
+      overflow-x: hidden;
+    }
+
+    .noise {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      opacity: .18;
+      background-image:
+        linear-gradient(rgba(255,255,255,.015) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.015) 1px, transparent 1px);
+      background-size: 34px 34px;
+      mask-image: linear-gradient(to bottom, black, transparent 85%);
+    }
+
+    .wrap {
+      width: min(100%, 620px);
+      position: relative;
+      z-index: 1;
+    }
+
+    .card {
+      background: linear-gradient(180deg, rgba(18,18,22,.96), rgba(10,10,13,.93));
+      border: 1px solid var(--border);
+      border-radius: 28px;
+      padding: 30px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(16px);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 18px;
+    }
+
+    .avatar {
+      width: 88px;
+      height: 88px;
+      border-radius: 24px;
+      display: grid;
+      place-items: center;
+      font-family: Orbitron, sans-serif;
+      font-size: 42px;
+      font-weight: 800;
+      background:
+        linear-gradient(145deg, rgba(255,43,54,.2), rgba(255,43,54,0) 55%),
+        #0f0f13;
+      border: 1px solid rgba(255,43,54,.4);
+      box-shadow: inset 0 0 30px rgba(229,9,20,.07), 0 10px 35px rgba(0,0,0,.35);
+      color: #fff;
+      flex: 0 0 auto;
+    }
+
+    h1 {
+      font-family: Orbitron, Inter, sans-serif;
+      margin: 0 0 4px;
+      font-size: clamp(30px, 8vw, 46px);
+      line-height: 1;
+      letter-spacing: .5px;
+    }
+
+    .handle {
+      color: var(--red-2);
+      font-weight: 800;
+      font-size: 14px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .bio {
+      margin: 18px 0 24px;
+      color: #d4d4da;
+      line-height: 1.6;
+      font-size: 15px;
+    }
+
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 11px;
+      border: 1px solid rgba(255,43,54,.28);
+      border-radius: 999px;
+      background: rgba(229,9,20,.08);
+      color: #ffd9db;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 22px;
+    }
+
+    .status::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: var(--red-2);
+      box-shadow: 0 0 14px var(--red-2);
+    }
+
+    .links {
+      display: grid;
+      gap: 12px;
+    }
+
+    .link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      min-height: 64px;
+      padding: 14px 16px;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      background: linear-gradient(180deg, rgba(31,31,37,.96), rgba(21,21,26,.96));
+      color: #fff;
+      text-decoration: none;
+      transition: transform .18s ease, border-color .18s ease, background .18s ease, box-shadow .18s ease;
+    }
+
+    .link:hover,
+    .link:focus-visible {
+      transform: translateY(-2px);
+      border-color: rgba(255,43,54,.5);
+      background: linear-gradient(180deg, rgba(43,26,30,.98), rgba(26,18,21,.98));
+      box-shadow: 0 12px 28px rgba(0,0,0,.28);
+      outline: none;
+    }
+
+    .left {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      min-width: 0;
+    }
+
+    .icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      background: #0c0c10;
+      border: 1px solid rgba(255,255,255,.07);
+      font-weight: 800;
+      color: var(--red-2);
+      flex: 0 0 auto;
+    }
+
+    .copy strong {
+      display: block;
+      font-size: 15px;
+      margin-bottom: 2px;
+    }
+
+    .copy span {
+      display: block;
+      color: var(--muted);
+      font-size: 12px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 340px;
+    }
+
+    .arrow {
+      color: #777782;
+      font-size: 18px;
+      flex: 0 0 auto;
+    }
+
+    .featured {
+      margin-bottom: 16px;
+      padding: 18px;
+      border-radius: 20px;
+      border: 1px solid rgba(255,43,54,.35);
+      background:
+        linear-gradient(135deg, rgba(229,9,20,.16), rgba(229,9,20,.03) 55%),
+        rgba(19,19,24,.95);
+    }
+
+    .featured-label {
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--red-2);
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      margin-bottom: 7px;
+    }
+
+    .featured h2 {
+      margin: 0 0 12px;
+      font-size: 19px;
+      line-height: 1.35;
+    }
+
+    .featured a {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--red);
+      color: white;
+      text-decoration: none;
+      font-weight: 800;
+      padding: 10px 13px;
+      border-radius: 12px;
+      transition: transform .18s ease, background .18s ease;
+    }
+
+    .featured a:hover { transform: translateY(-1px); background: var(--red-2); }
+
+    footer {
+      text-align: center;
+      color: #74747e;
+      font-size: 11px;
+      margin-top: 18px;
+    }
+
+    @media (max-width: 520px) {
+      .card { padding: 22px 18px; border-radius: 24px; }
+      .brand { align-items: flex-start; }
+      .avatar { width: 76px; height: 76px; font-size: 36px; border-radius: 20px; }
+      .copy span { max-width: 210px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="noise"></div>
+
+  <main class="wrap">
+    <section class="card" aria-label="Toonnezz links">
+      <header class="brand">
+        <div class="avatar" aria-hidden="true">T</div>
+        <div>
+          <h1>TOONNEZZ</h1>
+          <div class="handle">@toonnezz1</div>
+        </div>
+      </header>
+
+      <p class="bio">Gaming • Funny Moments • Chaos<br>Watch the videos, catch the streams, and follow everywhere.</p>
+      <div class="status">New content regularly</div>
+
+      <article class="featured">
+        <div class="featured-label">Featured</div>
+        <h2>Watch the latest Toonnezz video on YouTube</h2>
+        <a href="https://www.youtube.com/@toonnezz" target="_blank" rel="noopener noreferrer">▶ Watch on YouTube</a>
+      </article>
+
+      <nav class="links" aria-label="Social media links">
+        <a class="link" href="https://www.youtube.com/@toonnezz" target="_blank" rel="noopener noreferrer">
+          <div class="left"><div class="icon">YT</div><div class="copy"><strong>YouTube</strong><span>@toonnezz</span></div></div><span class="arrow">↗</span>
+        </a>
+
+        <a class="link" href="https://www.twitch.tv/toonnezz" target="_blank" rel="noopener noreferrer">
+          <div class="left"><div class="icon">TW</div><div class="copy"><strong>Twitch</strong><span>twitch.tv/toonnezz</span></div></div><span class="arrow">↗</span>
+        </a>
+
+        <a class="link" href="https://www.tiktok.com/@toonnezz1" target="_blank" rel="noopener noreferrer">
+          <div class="left"><div class="icon">TT</div><div class="copy"><strong>TikTok</strong><span>@toonnezz1</span></div></div><span class="arrow">↗</span>
+        </a>
+
+        <a class="link" href="https://www.instagram.com/toonnezz/" target="_blank" rel="noopener noreferrer">
+          <div class="left"><div class="icon">IG</div><div class="copy"><strong>Instagram</strong><span>@toonnezz</span></div></div><span class="arrow">↗</span>
+        </a>
+
+        <a class="link" href="https://x.com/toonnezz1" target="_blank" rel="noopener noreferrer">
+          <div class="left"><div class="icon">X</div><div class="copy"><strong>X</strong><span>@toonnezz1</span></div></div><span class="arrow">↗</span>
+        </a>
+      </nav>
+
+      <footer>© <span id="year"></span> Toonnezz. All links in one place.</footer>
+    </section>
+  </main>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
